@@ -1,0 +1,6 @@
+{
+  "name": "Lexicon",
+  "description": "Every word, sculpted. Free AI-powered writing tools including Word Counter, Grammar Fixer, Paraphraser, Tone Changer, and Summarizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
